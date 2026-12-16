@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "total": 29,
+    "by_direction": {
+      "驶近": 15,
+      "驶离": 14
+    },
+    "by_class": {
+      "car": 25,
+      "truck": 4
+    },
+    "by_line": {
+      "左侧车道": {
+        "total": 15,
+        "by_direction": {
+          "驶近": 15,
+          "驶离": 0
+        },
+        "by_class": {
+          "car": 15
+        }
+      },
+      "右侧车道": {
+        "total": 14,
+        "by_direction": {
+          "驶近": 0,
+          "驶离": 14
+        },
+        "by_class": {
+          "car": 10,
+          "truck": 4
+        }
+      }
+    }
+  },
+  "meta": {
+    "video": "sample_video.mp4",
+    "wh": "1280x720",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 601,
+    "duration": 20.03,
+    "model": "data/yolo11n.pt",
+    "device": "0",
+    "tracker": "bytetrack.yaml",
+    "conf": 0.25,
+    "iou": 0.5,
+    "imgsz": 960,
+    "dir_labels": [
+      "驶近",
+      "驶离"
+    ],
+    "avg_speed": 22.701792855266753,
+    "timing_ms": {
+      "preprocess": 6.123429949464317,
+      "inference": 9.419540598924224,
+      "postprocess": 1.867663229450726
+    },
+    "wall_time_s": 14.47,
+    "fps_processing": 41.52,
+    "realtime_factor": 0.72,
+    "config": {
+      "model": "data/yolo11n.pt",
+      "conf": 0.25,
+      "iou": 0.5,
+      "imgsz": 960,
+      "device": "0",
+      "tracker": "bytetrack.yaml",
+      "anchor": "bottom_center",
+      "deadband_px": 5.0,
+      "cooldown_frames": 15,
+      "max_step_px": 120.0,
+      "min_track_frames": 3,
+      "pixels_per_meter": 65.0,
+      "classes": [
+        "bicycle",
+        "car",
+        "motorcycle",
+        "bus",
+        "truck"
+      ],
+      "lines": [
+        "左侧车道: (60.0, 560.0) -> (595.0, 560.0) (驶近/驶离)",
+        "右侧车道: (700.0, 560.0) -> (1140.0, 560.0) (驶近/驶离)"
+      ]
+    }
+  }
+}

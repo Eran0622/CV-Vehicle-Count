@@ -1,0 +1,147 @@
+{
+  "speeds": {
+    "0": {
+      "device": "0",
+      "frames": 601,
+      "wall_s": 12.59,
+      "fps": 47.75,
+      "preprocess_ms": 3.78,
+      "inference_ms": 9.55,
+      "postprocess_ms": 1.75
+    },
+    "cpu": {
+      "device": "cpu",
+      "frames": 601,
+      "wall_s": 33.68,
+      "fps": 17.84,
+      "preprocess_ms": 1.53,
+      "inference_ms": 49.03,
+      "postprocess_ms": 1.27
+    }
+  },
+  "annotator": {
+    "annotator_ms_per_frame": 19.75
+  },
+  "sweep": [
+    {
+      "group": "conf",
+      "value": 0.1,
+      "total": 27,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 12
+      },
+      "by_class": {
+        "car": 22,
+        "truck": 5
+      },
+      "fps_processing": 42.15,
+      "sweep": 0.1
+    },
+    {
+      "group": "conf",
+      "value": 0.15,
+      "total": 27,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 12
+      },
+      "by_class": {
+        "car": 22,
+        "truck": 5
+      },
+      "fps_processing": 47.19,
+      "sweep": 0.15
+    },
+    {
+      "group": "conf",
+      "value": 0.2,
+      "total": 27,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 12
+      },
+      "by_class": {
+        "car": 22,
+        "truck": 5
+      },
+      "fps_processing": 45.76,
+      "sweep": 0.2
+    },
+    {
+      "group": "conf",
+      "value": 0.25,
+      "total": 27,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 12
+      },
+      "by_class": {
+        "car": 22,
+        "truck": 5
+      },
+      "fps_processing": 45.56,
+      "sweep": 0.25
+    },
+    {
+      "group": "conf",
+      "value": 0.35,
+      "total": 27,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 12
+      },
+      "by_class": {
+        "car": 22,
+        "truck": 5
+      },
+      "fps_processing": 46.35,
+      "sweep": 0.35
+    },
+    {
+      "group": "conf",
+      "value": 0.45,
+      "total": 27,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 12
+      },
+      "by_class": {
+        "car": 22,
+        "truck": 5
+      },
+      "fps_processing": 46.89,
+      "sweep": 0.45
+    },
+    {
+      "group": "imgsz",
+      "value": 480.0,
+      "total": 27,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 12
+      },
+      "by_class": {
+        "car": 24,
+        "truck": 3
+      },
+      "fps_processing": 45.68,
+      "sweep": 480
+    },
+    {
+      "group": "imgsz",
+      "value": 960.0,
+      "total": 29,
+      "by_direction": {
+        "驶近": 15,
+        "驶离": 14
+      },
+      "by_class": {
+        "car": 25,
+        "truck": 4
+      },
+      "fps_processing": 41.52,
+      "sweep": 960
+    }
+  ]
+}

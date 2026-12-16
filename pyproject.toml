@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vehicle-counter"
+version = "0.1.0"
+description = "Vehicle line-crossing counting and traffic flow statistics built on Ultralytics YOLO11 + ByteTrack"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8.3.0",
+    "opencv-python>=4.8.0",
+    "numpy>=1.24",
+    "pillow>=9.0",
+    "matplotlib>=3.7",
+    "imageio>=2.31",
+    "imageio-ffmpeg>=0.4.9",
+]
+
+[project.optional-dependencies]
+gui = ["gradio>=5.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+vehicle-counter = "vehicle_counter.cli:main"
+
+[tool.setuptools]
+packages = ["vehicle_counter"]

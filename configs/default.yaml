@@ -1,0 +1,29 @@
+# 车辆越线计数默认配置
+model: data/yolo11n.pt
+source: data/sample_video.mp4
+device: "0"            # "0" = 第一块 CUDA GPU；"cpu" = CPU
+conf: 0.25
+iou: 0.5
+imgsz: 640
+tracker: bytetrack.yaml
+classes: [1, 2, 3, 5, 7]   # bicycle, car, motorcycle, bus, truck
+
+anchor: bottom_center      # 车辆锚点：bottom_center（框底边中点，接触地面）或 centroid
+deadband_px: 5.0           # 滞回带宽度（像素）
+cooldown_frames: 15        # 同一轨迹在同一条线上的冷却帧数
+max_step_px: 120.0         # 单帧位移上限，超过视为 ID 跳变
+min_track_frames: 3        # 轨迹最小存活帧数
+max_age_frames: 30
+pixels_per_meter: 65.0     # 计数线附近的比例标定（约 65 px/m）；null 关闭测速
+speed_smooth: 0.5
+
+# 计数线：p1 -> p2；锚点从负侧到正侧记为 labels[0]，反向记为 labels[1]
+lines:
+  - name: 左侧车道
+    p1: [60, 560]
+    p2: [595, 560]
+    labels: [驶近, 驶离]
+  - name: 右侧车道
+    p1: [700, 560]
+    p2: [1140, 560]
+    labels: [驶近, 驶离]
