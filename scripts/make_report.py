@@ -22,7 +22,7 @@ DOCS = ROOT / "docs"
 IMGS = DOCS / "images"
 OUT = ROOT / "outputs"
 
-REPO_URL = "https://github.com/__REPO__"  # 推送后如有正式地址可替换
+REPO_URL = "https://github.com/Eran0622/CV-Vehicle-Count"
 DATE_CN = "2026 年 12 月"
 
 
